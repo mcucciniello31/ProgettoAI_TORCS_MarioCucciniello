@@ -38,8 +38,7 @@ FEATURE_COLS = [
 #Dato che anche qui le marce restano automatiche, definiamo la logica di cambio
 GEAR_SPEEDS = [0, 45, 90, 145, 200, 250]
 
-    def __init__(self):
-        self.d = {}
+   
 
     def parse_server_str(self, s: str):
         s = s.strip()[:-1]
